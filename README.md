@@ -1,6 +1,31 @@
 # Moxie · 语文 / 英语默写工具
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![在线体验](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-GitHub%20Pages-orange)](https://zsssal1012-design.github.io/moxie/) [![good first issue](https://img.shields.io/badge/contributions-welcome-brightgreen)](https://github.com/zsssal1012-design/moxie/labels/good%20first%20issue)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![good first issue](https://img.shields.io/badge/contributions-welcome-brightgreen)](https://github.com/zsssal1012-design/moxie/labels/good%20first%20issue) [![Status](https://img.shields.io/badge/status-archived%20%C2%B7%20%E5%B7%B2%E5%81%9C%E6%AD%A2%E6%9B%B4%E6%96%B0-lightgrey)]()
+
+---
+
+## ⚠️ 本仓库已停止更新（Archived）
+
+> **这个仓库是项目最早的原型，现在只作历史留存，不再接受新的功能提交。**
+>
+> 语文和英语已经拆成**两个独立仓库**并各自继续维护，请到新仓库下载最新版本：
+
+| 应用 | 新仓库 | 说明 |
+|---|---|---|
+| **语文默写** | ➡️ **[Chinese-Dictation](https://github.com/zsssal1012-design/Chinese-Dictation)** | 古诗文 / 字词 / 注释默写，**全新玻璃拟态 UI（v3.4）** |
+| **英语默写** | ➡️ **[English-Dictation](https://github.com/zsssal1012-design/English-Dictation)** | 单词 / 短语 / 三折叠 / 不规则动词，**全新玻璃拟态 UI** |
+
+**为什么要拆开？**
+两个 App 的技术栈、词库结构、发布节奏都已经完全不同，放在一个仓库里互相牵制：
+一次改动要同时验证两套构建，Issue 也混在一起分不清属于谁。
+拆成两个仓库后，各自独立发版、独立收 Issue，谁的问题一眼就能看清。
+
+**这个仓库里剩下的内容**：最初的单文件 Web 原型（`web/`）、最早的 APK 外壳与构建脚本（`android/`、`scripts/`）。
+它们仍可正常使用，但**功能停留在拆分之前**，不再修复 Bug、不再加新功能。
+
+**如果你是从这个仓库找过来的**：直接点上面表格里的链接去新仓库，那里是当前唯一在维护的版本。
+
+---
 
 > 面向中学生（尤其是**平板 / 大屏设备**）的离线默写练习工具。
 > 两个纯前端单文件 Web App + 零依赖 Android WebView 外壳，**不用装任何东西，双击 HTML 就能用**。
